@@ -1,0 +1,251 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TreyGFX - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@coreui/icons/css/all.min.css">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+    <header class="dock-header">
+        <div class="dock-shell glass-dock">
+            <a href="#home" class="dock-brand"><span class="dock-brand-tag">&gt;_</span>TreyGFX </a>
+            <button type="button" class="dock-toggle" aria-label="Basculer la navigation" aria-expanded="false">
+                <span class="dock-toggle-bar"></span>
+                <span class="dock-toggle-bar"></span>
+                <span class="dock-toggle-bar"></span>
+            </button>
+            <nav class="dock-nav" aria-label="Navigation principale">
+                <ul class="dock-nav-list">
+                    <li><a href="#home" class="dock-link nav-link">Accueil</a></li>
+                    <li><a href="#about" class="dock-link nav-link">À propos</a></li>
+                    <li><a href="#skills" class="dock-link nav-link">Compétences</a></li>
+                    <li><a href="#projects" class="dock-link nav-link">Projets</a></li>
+                    <li><a href="#contact" class="dock-link nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+            <div class="hero-grid" aria-hidden="true"></div>
+            <div class="hero-scan" aria-hidden="true"></div>
+
+            <div class="wrap hero-layout">
+                <div class="hero-copy reveal" data-reveal>
+                    <p class="hero-kicker mono">Graphiste - Developpeur</p>
+                    <h1 class="hero-title">
+                        <span class="glitch-wrap">
+                            <span class="glitch" data-text="Salut, moi c'est Trey.">Salut, moi c'est Trey.</span>
+                        </span>
+                    </h1>
+                    <p class="hero-lead copy-prose">
+                        Graphiste depuis 1 an, je donne vie à des univers visuels,
+                        des expériences créatives et un studio audio appelé <span class="hl">ShavedStudio</span>.
+                    </p>
+                    <p class="hero-body copy-prose reveal" data-reveal data-reveal-delay="80">
+                        Simplicité, projets, expérimentations:
+                        Ici, je partage ce que j’apprends et ce que je construis.
+                    </p>
+                    <div class="hero-actions reveal" data-reveal data-reveal-delay="120">
+                        <a href="#projects" class="btn btn-neon"><span>Découvrir ShavedStudio</span><i class="fas fa-bolt" aria-hidden="true"></i></a>
+                        <a href="#contact" class="btn btn-ghost"><span>Me contacter</span><i class="fas fa-angles-down" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="hero-scroll-hint mono" aria-hidden="true">
+                        <span>scroll</span>
+                        <span class="hero-scroll-line"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="wrap">
+                <header class="section-head reveal" data-reveal>
+                    <p class="section-tag mono">// À propos</p>
+                    <h2 class="section-title">Qui je suis</h2>
+                </header>
+                <div class="about-grid">
+                    <div class="about-card reveal" data-reveal>
+                        <p class="copy-prose">
+                            Salut, moi c’est TreyGFX. Je découvre le
+                            <span class="hl">graphisme</span> avec une curiosité sincere pour les
+                            <span class="hl">visuels,</span>les compositions simples et les idées qui prennent forme.
+                        </p>
+                    </div>
+                    <div class="about-card reveal" data-reveal data-reveal-delay="60">
+                        <p class="copy-prose">
+                            Le monde du graphisme est mon terrain d’exploration.
+                            J’y teste des idées, je déconstruis, je recommence.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills">
+            <div class="wrap">
+                <header class="section-head reveal" data-reveal>
+                    <p class="section-tag mono">// Compétences</p>
+                    <h2 class="section-title">Ce que j’utilise aujourd’hui</h2>
+                    <p class="section-lead copy-prose">
+                        Une base solide pour créer des projets simples mais propres, et continuer d’apprendre.
+                    </p>
+                </header>
+
+                <div class="skills-deck">
+                    <article class="skill-flip reveal" data-reveal>
+                        <div class="skill-flip-inner">
+                            <div class="skill-face skill-front">
+                                
+                                <h3> Photoshop</h3>
+                            </div>
+                            <div class="skill-face skill-back">
+                                <p>Miniatures, Bannieres, Captions </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-flip reveal" data-reveal data-reveal-delay="40">
+                        <div class="skill-flip-inner">
+                            <div class="skill-face skill-front">
+                                <i class="fa-brands fa-adobe"></i>
+                                <h3>After effects</h3>
+                            </div>
+                            <div class="skill-face skill-back">
+                                <p>Montages, Transisions et Animations</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-flip reveal" data-reveal data-reveal-delay="80">
+                        <div class="skill-flip-inner">
+                            <div class="skill-face skill-front">
+                                
+                                <h3>Premiere Pro</h3>
+                            </div>
+                            <div class="skill-face skill-back">
+                                <p>Montages Videos, Motion Designs</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    
+
+                    <article class="skill-flip reveal" data-reveal data-reveal-delay="160">
+                        <div class="skill-flip-inner">
+                            <div class="skill-face skill-front">
+                                
+                                <h3>Pinterest</h3>
+                            </div>
+                            <div class="skill-face skill-back">
+                                <p>Recherches d'Images, Inspirations. Pinterest est la source de tout mes projets.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects">
+            <div class="wrap">
+                <header class="section-head reveal" data-reveal>
+                    <p class="section-tag mono">// Projet</p>
+                    <h2 class="section-title">.ShavedStudio</h2>
+                    <p class="section-lead copy-prose">
+                        Un logiciel accessible directement depuis le navigateur, pour améliorer la qualité des images et supprimer les arrière-plans sans rien installer.
+                    </p>
+                </header>
+
+                <article class="project-feature reveal" data-reveal>
+                    <div class="project-visual">
+                        <div class="mockup">
+                            <div class="mockup-chrome">
+                                <div class="mockup-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="mockup-url mono">https://shavedstudio.com</div>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-brand">ShavedStudio</div>
+                                <div class="mockup-eq" aria-hidden="true">
+                                    <span></span></span><span></span><span></span><span></span><span></span>
+                                    <span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                                <p class="mockup-caption mono">effets · qualite · purificateur</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-copy">
+                        <h3 class="project-name">ShavedStudio</h3>
+                        <p class="project-desc copy-prose">
+                            Un studio d’édition d’images accessible directement depuis le navigateur, pour améliorer la qualité des visuels et supprimer les arrière-plans sans rien installer.
+                        </p>
+                        <ul class="tech-badges" aria-label="Technologies">
+                            <li><span class="tech-pill mono">Web Audio API</span></li>
+                            <li><span class="tech-pill mono">Javascript</span></li>
+                            <li><span class="tech-pill mono">Expérimentation Audio</span></li>
+                        </ul>
+                        <a href="youtube.co" target="_blank" rel="noreferrer" class="btn btn-cta">
+                            <span>Ouvrir ShavedStudio</span>
+                            <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+                    <p class="section-tag mono">// Contact</p>
+                    <h2 class="section-title">On discute&nbsp;?</h2>
+                    <p class="section-lead copy-prose">
+                        Pour un projet, une idée ou juste parler code, tu peux me trouver ici.
+                    </p>
+                </header>
+
+                <div class="contact-deck">
+                    <article class="contact-spot reveal" data-reveal>
+                        <div class="contact-orbit discord">
+                            <i class="fab fa-discord" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="contact-title">Discord</h3>
+                        <p class="contact-blurb copy-prose">Le plus simple pour discuter rapidement.</p>
+                        <div class="contact-row">
+                            <span class="contact-handle mono">
+                                <i class="fas fa-user" aria-hidden="true"></i>
+                                Trey.GFX
+                            </span>
+                            <button type="button" class="btn btn-copy mono" data-copy-discord>
+                                <i class="fas fa-copy" aria-hidden="true"></i>
+                                <span>Copier</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-row">
+            <p class="footer-brand mono">&gt; TreyGFX</p>
+            <p class="footer-note">&copy; 2026 – Portfolio personnel, en constante évolution.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
